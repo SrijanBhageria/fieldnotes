@@ -15,12 +15,13 @@ This folder holds app code only. **Never upload your trip file or backups here: 
 3. Wait until Home shows "Works offline: Ready", then test in airplane mode.
 
 ## Updating
-Upload the changed files over the old ones and change the version on line 1 of `sw.js`. Back up in the app first.
+Back up in the app first. Upload all files over the old ones. Open the app, wait a few seconds, then tap **New version ready**.
+For your own changes, raise the version on line 1 of `sw.js`.
 
 ## Data and services
-- Data is stored in the browser's IndexedDB on the phone. Documents and backups are encrypted with the passcode (AES-GCM, key from PBKDF2). Bookings, expenses, notes and photos rely on the phone's own lock.
+- Data is stored in the browser's IndexedDB on the phone. Documents and backups are encrypted with the passcode (AES-GCM, key from PBKDF2). Bookings, expenses, file names, notes and photos rely on the phone's own lock.
 - Weather: Open-Meteo. Exchange rates: open.er-api.com. No API keys are needed.
-- PDFs: PDF.js by Mozilla (Apache License 2.0).
+- PDFs: PDF.js by Mozilla (Apache License 2.0). Titles: Yeseva One (SIL Open Font License 1.1).
 
 ## Known limits
 - No background GPS, in-app map, push reminders or live traffic. Use the calendar file for reminders.
