@@ -21,9 +21,10 @@ For your own changes, raise the version on line 1 of `sw.js`.
 ## Data and services
 - Data is stored in the browser's IndexedDB on the phone. Documents and backups are encrypted with the passcode (AES-GCM, key from PBKDF2). Bookings, expenses, file names, notes and photos rely on the phone's own lock.
 - Weather: Open-Meteo. Exchange rates: open.er-api.com. No API keys are needed.
+- Maps: OpenFreeMap tiles (© OpenMapTiles, data from OpenStreetMap), drawn with MapLibre GL JS (BSD 3-Clause). Each area is downloaded only when you tap it.
 - PDFs: PDF.js by Mozilla (Apache License 2.0). Titles: Yeseva One (SIL Open Font License 1.1).
 
 ## Known limits
-- No background GPS, in-app map, push reminders or live traffic. Use the calendar file for reminders.
+- No background GPS, push reminders or live traffic. The map shows streets and pins, not turn-by-turn directions. Use the calendar file for reminders.
 - PDF details are read by rules, so always check them. Text in screenshots is not read.
 - Deleting the app from the Home Screen deletes its data. Keep backups.
